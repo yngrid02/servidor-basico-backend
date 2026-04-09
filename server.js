@@ -15,7 +15,7 @@ app.get('/usuarios', (req, res) => {
   });
 });
 
-// Rota POST
+
 app.post('/usuarios', (req, res) => {
   const { nome, email } = req.body;
 
